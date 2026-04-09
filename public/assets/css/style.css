@@ -1,0 +1,1035 @@
+:root {
+	--page-bg: #2c0f29;
+	--body-bg: #240428;
+	--why-bg: #402640;
+	--dark-bg: #7928794d;
+	--heading: #ffffff;
+	--text: #d8c0df;
+	--accent: #ff3179;
+	--accent-deep: #d31567;
+}
+
+@font-face {
+	font-family: "Gotham";
+	src: url("/assets/fonts/Gotham-Black.otf") format("otf");
+	font-weight: normal;
+}
+
+html,
+body {
+	margin: 0;
+	min-height: 100%;
+}
+
+body {
+	background: var(--page-bg);
+	color: var(--text);
+	font-family: "Gotham", sans-serif;
+}
+
+img {
+	max-width: 100%;
+	display: block;
+}
+
+.illustration-section {
+	position: relative;
+}
+
+.illustration-art-ribbon {
+	position: absolute;
+	width: 49%;
+	right: 0px;
+	top: -1px;
+}
+
+.illustration-art-C {
+	position: absolute;
+	width: 11%;
+	right: 27.5%;
+	top: 14.5%;
+}
+
+.illustration-art-CPP {
+	position: absolute;
+	width: 8%;
+	right: 26.4%;
+	top: 36.6%;
+}
+
+.page-width {
+	width: 100%;
+	padding-left: 12.8em;
+	padding-right: 10em;
+}
+
+.site-header__inner {
+	min-height: 28px;
+	gap: 20px;
+	padding-top: 10px;
+}
+
+.site-header__brand img {
+	width: 113px;
+	height: auto;
+}
+
+.site-nav a {
+	color: #edd7ec;
+	text-decoration: none;
+	font-size: 10px;
+	font-weight: 800;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-header__brand:focus-visible {
+	outline: none;
+	color: #fff;
+}
+
+.hero-section__inner {
+	padding-top: 30px;
+	padding-bottom: 18px;
+}
+
+.hero-copy {
+	max-width: 60%;
+	padding-top: 52px;
+}
+
+.hero-copy__brand {
+	width: 220px;
+	height: 40px;
+	margin-bottom: 38px;
+}
+
+.hero-copy__eyebrow {
+	margin: 0 0 9px;
+	color: #d6bed9;
+	font-size: 18px;
+	line-height: 26px;
+}
+
+.hero-copy__title {
+	margin: 0;
+	color: var(--heading);
+	font-size: 44px;
+	font-weight: 900;
+	line-height: 50px;
+}
+
+.hero-copy__status {
+	padding-top: 15px;
+	color: #a98ab1;
+	font-size: 14px;
+}
+
+.signup-strip {
+	background: linear-gradient(to right, #8e608e, #402640, #371a34);
+}
+
+.signup-strip__inner {
+	min-height: 133px;
+	padding-top: 48px;
+	padding-bottom: 53.5px;
+}
+
+.signup-strip__copy {
+	margin-bottom: 12px;
+}
+
+.section-heading {
+	margin: 0;
+	color: var(--heading);
+	font-size: 40px;
+	line-height: 42px;
+	font-weight: 900;
+}
+
+.section-heading--center {
+	font-size: 36px;
+}
+
+.signup-strip__copy p {
+	margin-top: 1px;
+	color: #fff;
+	font-size: 18px;
+}
+
+.signup-form {
+	width: min(500px, 100%);
+	border-radius: 999px;
+	box-shadow: 0 1px 0 rgba(255, 255, 255, 0.15) inset;
+}
+
+.signup-form input {
+	flex: 1 1 auto;
+	width: 530px;
+	height: 64px;
+	padding: 12px 28px;
+	font: inherit;
+	color: #241629;
+	outline: none;
+}
+
+.signup-form button {
+	border-radius: 999px;
+	padding: 18px 34px;
+	color: #fff;
+	background: linear-gradient(90deg, var(--accent) 0%, var(--accent-deep) 100%);
+	font-weight: 800;
+}
+
+.signup-form button:hover {
+	filter: brightness(1.05);
+}
+
+.signup-strip__footnote {
+	margin: 25px 0 0;
+	gap: 11px;
+	color: #f2e5f4;
+}
+
+.signup-strip__pill {
+	border-radius: 999px;
+	background: #c6aac6;
+	padding: 5px 17px;
+	color: #8f618f;
+	font-size: 14px;
+}
+
+.signup-strip__note {
+	padding-top: 6px;
+	line-height: 28px;
+	letter-spacing: 0.02em;
+}
+
+.signup-strip__note strong {
+	font-weight: 900;
+	font-size: 13px;
+}
+
+.intro-band {
+	background: linear-gradient(to top, #42173d76, #1706174d);
+}
+
+.intro-band__inner {
+	padding-top: 90px;
+	padding-bottom: 48px;
+}
+
+.intro-band__heading {
+	margin-bottom: 50px;
+	padding-left: 25rem;
+}
+
+.intro-band__badge {
+	right: calc(50% - 220px);
+	top: -50px;
+}
+
+.feature-list {
+	gap: 50px;
+}
+
+.feature-list li {
+	padding-left: 20px;
+	color: #e7d8eb;
+	line-height: 1.4;
+}
+
+.feature-list li::before {
+	content: "#";
+	position: absolute;
+	left: 0;
+	top: 0;
+	color: #fff;
+	font-weight: 800;
+}
+
+.body-copy__inner {
+	padding-top: 50px;
+	padding-bottom: 51px;
+	max-width: 85%;
+}
+
+.body-copy p {
+	margin: 0;
+	color: #cdb5d5;
+	line-height: 28px;
+	letter-spacing: 0.1px;
+}
+
+.body-copy span {
+	font-weight: 900;
+}
+
+.body-copy p + p {
+	margin-top: 18px;
+}
+
+.why-band {
+	background: var(--why-bg);
+}
+
+.why-band__inner {
+	padding: 25px 0 5px 110px;
+}
+
+.why-band__art img {
+	max-width: none;
+}
+
+.why-band__copy p {
+	margin: 12px 0 0;
+	color: #d9c5de;
+	line-height: 1.7;
+	width: 80%;
+}
+
+.early-band {
+	background: var(--page-bg);
+}
+
+.early-band__inner {
+	padding-top: 74px;
+	padding-bottom: 78px;
+}
+
+.early-band__description {
+	margin: 39px 0 0;
+	color: #ccb4d5;
+	line-height: 1.8;
+}
+
+.release-cards {
+	margin-top: 28px;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 20px;
+}
+
+.release-card {
+	min-height: 87px;
+	border-radius: 999px;
+	background: #1d031f;
+	border: 1px solid rgba(255, 255, 255, 0.08);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+	padding: 8px 16px;
+	gap: 30px;
+}
+
+.release-card__status {
+	min-width: 135px;
+	border-radius: 999px;
+	padding: 10px 13px;
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.release-card__status--active {
+	border: 3px solid #431f43;
+}
+
+.release-card__status--unactive {
+	border: 0;
+}
+
+.release-card__status--released {
+	color: #331433;
+	background: #c6aac6;
+}
+
+.release-card__status--coming-soon {
+	color: #c6aac6;
+	background: #331433;
+}
+
+.release-card__logo {
+	height: 35px;
+	width: auto;
+	max-width: 145px;
+	object-fit: contain;
+	margin-left: 20px;
+}
+
+.cta-band {
+	background: var(--body-bg);
+}
+
+.cta-band__inner {
+	padding-top: 40px;
+	padding-bottom: 42px;
+}
+
+.signup-form--cta {
+	width: min(580px, 100%);
+	margin: 14px auto 0;
+}
+
+.signup-form--cta input {
+	flex: 1 1 auto;
+	width: 530px;
+	height: 64px;
+	padding: 12px 28px;
+	font: inherit;
+	color: #241629;
+	outline: none;
+}
+
+.signup-form--cta button {
+	border-radius: 999px;
+	padding: 18px 34px;
+	color: #fff;
+	background: linear-gradient(90deg, var(--accent) 0%, var(--accent-deep) 100%);
+	font-weight: 800;
+}
+
+.final-title {
+	font-size: 28px;
+	margin-bottom: 24px;
+}
+
+.section-heading:focus-visible,
+.site-nav a:focus-visible,
+.signup-form input:focus-visible,
+.signup-form button:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+	.illustration-art-ribbon {
+		width: 52%;
+		top: -1px;
+	}
+
+	.illustration-art-C {
+		width: 10%;
+		right: 29.5%;
+		top: 16.5%;
+	}
+
+	.illustration-art-CPP {
+		width: 7%;
+		right: 28.4%;
+		top: 32.6%;
+	}
+
+	.page-width {
+		padding-left: 5em;
+		padding-right: 8.5em;
+	}
+
+	.site-header__brand img {
+		width: 110px;
+	}
+
+	.site-nav a {
+		font-size: 9px;
+	}
+
+	.hero-copy {
+		padding-top: 30px;
+	}
+
+	.hero-copy__eyebrow {
+		font-size: 16px;
+	}
+
+	.hero-copy__title {
+		font-size: 35px;
+		line-height: 45px;
+	}
+
+	.signup-strip__inner {
+		padding-top: 40px;
+		padding-bottom: 50px;
+	}
+
+	.section-heading {
+		font-size: 30px;
+	}
+
+	.section-heading--center {
+		font-size: 30px;
+	}
+
+	.signup-strip__copy p {
+		font-size: 14px;
+	}
+
+	.signup-strip__pill {
+		padding: 5px 15px;
+		color: #8f618f;
+		font-size: 10px;
+	}
+
+	.signup-strip__note {
+		padding-top: 0px;
+		font-size: 12px;
+		letter-spacing: 0.02em;
+	}
+
+	.signup-strip__note strong {
+		font-size: 10px;
+	}
+
+	.intro-band__inner {
+		padding-top: 60px;
+		padding-bottom: 45px;
+	}
+
+	.intro-band__heading {
+		padding-left: 17rem;
+	}
+
+	.intro-band__badge {
+		right: calc(50% - 215px);
+	}
+
+	.feature-list {
+		gap: 15px;
+	}
+
+	.feature-list li {
+		padding-left: 18px;
+		font-size: 11px;
+	}
+
+	.body-copy__inner {
+		max-width: 100%;
+	}
+
+	.body-copy p {
+		font-size: 12px;
+	}
+
+	.why-band__inner {
+		padding: 0;
+	}
+
+	.why-band__copy p {
+		font-size: 12px;
+	}
+
+	.early-band__inner {
+		padding-top: 50px;
+		padding-bottom: 60px;
+	}
+
+	.early-band__description {
+		font-size: 12px;
+	}
+
+	.release-card {
+		min-height: 65px;
+	}
+
+	.release-card__status {
+		min-width: 100px;
+		padding: 5px 5px;
+		font-size: 9px;
+	}
+
+	.release-card__logo {
+		height: 27px;
+		margin-left: 0px;
+	}
+
+	.final-title {
+		font-size: 24px;
+	}
+}
+
+@media (max-width: 768px) {
+	.illustration-art-ribbon {
+		width: 50%;
+		top: 0px;
+		z-index: -11;
+	}
+
+	.illustration-art-C {
+		width: 8%;
+		right: 29.3%;
+		z-index: -12;
+	}
+
+	.illustration-art-CPP {
+		width: 6.7%;
+		right: 26.8%;
+		top: 26.4%;
+	}
+
+	.page-width {
+		padding-left: 4em;
+		padding-right: 2em;
+	}
+
+	.hero-copy__brand {
+		width: 180px;
+		height: 35px;
+		margin-bottom: 30px;
+	}
+
+	.hero-copy__eyebrow {
+		font-size: 14px;
+		line-height: 20px;
+	}
+
+	.hero-copy__title {
+		font-size: 28px;
+		line-height: 40px;
+	}
+
+	.hero-copy__status {
+		padding-top: 13px;
+		font-size: 12px;
+	}
+
+	.signup-strip__inner {
+		padding-top: 38px;
+		padding-bottom: 38px;
+	}
+
+	.section-heading {
+		font-size: 26px;
+		line-height: 40px;
+	}
+
+	.section-heading--center {
+		font-size: 28px;
+	}
+
+	.signup-strip__copy p {
+		font-size: 14px;
+	}
+
+	.signup-form {
+		width: min(435px, 100%);
+	}
+
+	.signup-form input {
+		height: 50px;
+		padding: 12px 21px;
+	}
+
+	.signup-form button {
+		padding: 15px 20px;
+		font-size: 12px !important;
+	}
+
+	.signup-strip__pill {
+		padding: 4px 10px;
+		font-size: 9px;
+	}
+
+	.signup-strip__note {
+		padding-top: 0px;
+		font-size: 9px;
+	}
+
+	.signup-strip__note strong {
+		font-size: 8px;
+	}
+
+	.intro-band__inner {
+		padding-top: 30px;
+		padding-bottom: 40px;
+	}
+
+	.intro-band__heading {
+		margin-bottom: 30px;
+		padding-left: 13rem;
+	}
+
+	.intro-band__badge {
+		right: calc(50% - 185px);
+		top: -38px;
+		width: 15%;
+	}
+
+	.feature-list li {
+		padding-left: 9px;
+		line-height: 0;
+		font-size: 9.9px;
+	}
+
+	.body-copy__inner {
+		padding-top: 40px;
+		padding-bottom: 41px;
+		max-width: 90%;
+	}
+
+	.body-copy p {
+		line-height: 28px;
+		font-size: 10px;
+	}
+
+	.why-band__inner {
+		padding: 20px 0;
+	}
+
+	.why-band__art img {
+		width: 300px;
+	}
+
+	.why-band__copy p {
+		font-size: 10px;
+	}
+
+	.early-band__inner {
+		padding-top: 40px;
+		padding-bottom: 50px;
+	}
+
+	.early-band__description {
+		margin: 30px 0 0;
+		font-size: 10px;
+	}
+
+	.release-cards {
+		margin-top: 20px;
+		gap: 10px;
+	}
+
+	.release-card {
+		min-height: 60px;
+		padding: 4px 16px;
+		gap: 20px;
+	}
+
+	.release-card__status {
+		min-width: 100px;
+		padding: 6px 7px;
+		font-size: 9px;
+	}
+
+	.release-card__logo {
+		height: 22px;
+		margin-left: -5px;
+	}
+
+	.signup-form--cta {
+		width: min(435px, 100%);
+	}
+
+	.signup-form--cta input {
+		height: 50px;
+	}
+
+	.signup-form--cta button {
+		padding: 15px 20px;
+	}
+
+	.final-title {
+		font-size: 20px;
+	}
+}
+
+@media (max-width: 320px) {
+	.site-header__inner {
+		justify-content: space-between;
+		flex-wrap: nowrap;
+	}
+
+	.site-nav:not(.site-nav--mobile) {
+		display: none !important;
+	}
+
+	.site-nav--mobile {
+		display: block !important;
+		margin-top: 0;
+		margin-left: auto;
+		padding-right: 16px;
+		flex: 0 0 auto;
+	}
+
+	.site-nav--mobile summary {
+		cursor: pointer;
+		gap: 2px;
+		width: 34px;
+		height: 34px;
+		padding: 0;
+		color: #edd7ec;
+		border: 1px solid rgba(237, 215, 236, 0.35);
+		border-radius: 10px;
+		background: rgba(29, 3, 31, 0.92);
+	}
+
+	.site-nav--mobile summary::-webkit-details-marker {
+		display: none;
+	}
+
+	.site-nav__bar {
+		display: block;
+		width: 16px;
+		height: 2px;
+		border-radius: 999px;
+		background: #edd7ec;
+		transition:
+			transform 0.2s ease,
+			opacity 0.2s ease;
+	}
+
+	.site-nav__bar--top {
+		transform: translateY(0);
+	}
+
+	.site-nav__bar--middle {
+		transform: translateY(0);
+	}
+
+	.site-nav__bar--bottom {
+		transform: translateY(0);
+	}
+
+	.site-nav--mobile[open] .site-nav__bar--top {
+		transform: translateY(4px) rotate(45deg);
+	}
+
+	.site-nav--mobile[open] .site-nav__bar--middle {
+		opacity: 0;
+	}
+
+	.site-nav--mobile[open] .site-nav__bar--bottom {
+		transform: translateY(-4px) rotate(-45deg);
+	}
+
+	.site-nav__panel {
+		top: calc(100% + 10px);
+		right: 13px;
+		width: min(296px, calc(100vw - 24px));
+		gap: 10px;
+		padding: 12px 14px;
+		border-radius: 18px;
+		background: #1d031fd1;
+		z-index: 5;
+	}
+
+	.site-nav__panel a {
+		color: #edd7ec;
+		text-decoration: none;
+		font-size: 10px;
+		font-weight: 800;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+	}
+
+	.site-nav__panel a:hover,
+	.site-nav__panel a:focus-visible {
+		outline: none;
+		color: #fff;
+	}
+
+	.illustration-art-ribbon {
+		width: 92%;
+		right: 0px;
+		top: -1px;
+	}
+
+	.illustration-art-C {
+		width: 20%;
+		right: 6.3%;
+		top: 30%;
+		z-index: -10;
+	}
+
+	.illustration-art-CPP {
+		width: 16%;
+		right: 2%;
+		top: 45%;
+	}
+
+	.page-width {
+		padding-left: 2em;
+		padding-right: 0.2em;
+	}
+
+	.hero-section__inner {
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+
+	.hero-copy {
+		padding-top: 35px;
+	}
+
+	.hero-copy__brand {
+		width: 171px;
+		margin-bottom: 30px;
+	}
+
+	.hero-copy__eyebrow {
+		margin: 0 0 6px;
+		font-size: 7px;
+		line-height: 10px;
+	}
+
+	.hero-copy__title {
+		font-size: 13px;
+		line-height: 20px;
+	}
+
+	.hero-copy__status {
+		padding-top: 10px;
+		font-size: 6px;
+	}
+
+	.section-heading {
+		font-size: 12px;
+		line-height: 22px;
+	}
+
+	.section-heading--center {
+		font-size: 12px;
+	}
+
+	.signup-strip__copy p {
+		font-size: 8px;
+	}
+
+	.signup-form {
+		width: min(250px, 100%);
+	}
+
+	.signup-form input {
+		width: 100px;
+		height: 20px;
+		padding: 6px 12px;
+		font-size: 8px;
+	}
+
+	.signup-form button {
+		padding: 3.7px 5.2px;
+		font-size: 6.5px !important;
+	}
+
+	.signup-strip__footnote {
+		margin: 8px 0 0;
+		gap: 8px;
+	}
+
+	.signup-strip__pill {
+		padding: 4px 8px;
+		font-size: 6px;
+	}
+
+	.signup-strip__note {
+		padding-top: 5px;
+		line-height: 13px;
+		letter-spacing: 0.02em;
+		font-size: 6px !important;
+	}
+
+	.signup-strip__note strong {
+		font-size: 4px;
+	}
+
+	.intro-band__heading {
+		margin-bottom: 15px;
+		padding-left: 4.5em;
+	}
+
+	.intro-band__badge {
+		right: calc(50% - 64px);
+		top: -12px;
+	}
+
+	.custom-flex {
+		flex-direction: column;
+	}
+
+	.feature-list {
+		gap: 14px;
+	}
+
+	.feature-list li {
+		padding-left: 10px;
+		font-size: 7px;
+	}
+
+	.body-copy__inner {
+		padding-top: 30px;
+		padding-bottom: 40px;
+		max-width: 90%;
+	}
+
+	.body-copy p {
+		line-height: 15px;
+		letter-spacing: 0.1px;
+		font-size: 8px;
+	}
+
+	.why-band__art img {
+		width: 150px;
+	}
+
+	.why-band__copy p {
+		width: 90%;
+		font-size: 6px;
+	}
+
+	.early-band__description {
+		line-height: 1.4;
+		font-size: 6px;
+		width: 90%;
+	}
+
+	.release-cards {
+		margin-top: 20px;
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+		gap: 8px;
+	}
+
+	.release-card {
+		width: 90%;
+		min-height: 50px;
+		padding: 6px 12px;
+	}
+
+	.release-card__status {
+		min-width: 70px;
+		padding: 4px 8px;
+		font-size: 8px;
+	}
+
+	.release-card__logo {
+		height: auto;
+		width: auto;
+		max-width: 60px;
+		margin-left: 15px;
+	}
+
+	.signup-strip__inner,
+	.intro-band__inner,
+	.why-band__inner,
+	.early-band__inner,
+	.cta-band__inner {
+		padding-top: 15px;
+		padding-bottom: 30px;
+	}
+
+	.signup-form--cta {
+		width: min(250px, 100%);
+	}
+
+	.signup-form--cta input {
+		width: 100px;
+		height: 20px;
+		padding: 6px 12px;
+		font-size: 8px;
+	}
+
+	.signup-form--cta button {
+		padding: 3.7px 5.2px;
+		font-size: 6.5px !important;
+	}
+
+	.final-title {
+		font-size: 10px;
+		margin-bottom: 20px;
+	}
+}
